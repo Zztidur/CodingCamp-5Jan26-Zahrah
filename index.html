@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Tugas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="todo-box">
+        <h1>Daftar Tugas</h1>
+
+        <div class="form">
+            <input type="text" id="tugasInput" placeholder="Tambahkan Tugas..">
+            <input type="date" id="tanggalInput">
+            <button id="tambahBtn">Tambah</button>
+        </div>
+
+        <div class="menu">
+            <select id="filterStatus">
+                <option value="semua">Semua</option>
+                <option value="belum">Belum Selesai</option>
+                <option value="selesai">Selesai</option>
+            </select>
+
+            <button id="hapusSemua">Hapus</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Tugas</th>
+                    <th>Tanggal</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="daftarTugas">
+                <tr>
+                    <td colspan="4" class="kosong">Belum ada tugas</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

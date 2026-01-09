@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #a4a9ac, #96aab0, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.todo-box {
+    background: #2d4543;
+    width: 550px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.todo-box h1 {
+    text-align: center;
+    color: #e0e7ff;
+    margin-bottom: 20px;
+}
+
+.form {
+    display: flex;
+    gap: 10px;
+}
+
+.form input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background: #111827;
+    color: #fff;
+}
+
+.form button {
+    background: #38bdf8;
+    border: none;
+    border-radius: 6px;
+    color: #000;
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.menu select,
+.menu button {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.menu select {
+    background: #111827;
+    color: #fff;
+}
+
+.menu button {
+    background: #ef4444;
+    color: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111827;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background: #020617;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+.status {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.belum {
+    background: #facc15;
+    color: #000;
+}
+
+.selesai {
+    background: #22c55e;
+    color: #000;
+}
+
+.hapus {
+    background: #dc2626;
+    color: #fff;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.kosong {
+    color: #9ca3af;
+}
+
+
